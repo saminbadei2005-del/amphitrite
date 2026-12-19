@@ -123,7 +123,7 @@ export function RegisterPage() {
         <div className="amp-card-border rounded-[30px] p-6 sm:p-8 shadow-md space-y-5">
           <div className="text-center space-y-1.5">
             <img
-              src="/assets/extracted/logo-amphitrite.png"
+              src="/amphitrite/assets/extracted/logo-amphitrite.png"
               alt="Amphitrite"
               className="w-16 h-auto mx-auto object-contain"
             />

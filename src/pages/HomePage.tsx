@@ -10,31 +10,31 @@ const HOME_NAV_ITEMS = [
   {
     label: 'ماهی ها و زندگیشون',
     path: '/fish',
-    icon: '/assets/extracted/home-icon-fish.png',
+    icon: '/amphitrite/assets/extracted/home-icon-fish.png',
     iconClass: '-left-10 sm:-left-12 w-[96px] sm:w-[116px]',
   },
   {
     label: 'ماهی وبلاگ',
     path: '/blog',
-    icon: '/assets/extracted/home-icon-blog.png',
+    icon: '/amphitrite/assets/extracted/home-icon-blog.png',
     iconClass: '-left-10 sm:-left-12 w-[96px] sm:w-[116px]',
   },
   {
     label: 'تجهیزات آکواریوم',
     path: '/aquarium',
-    icon: '/assets/extracted/home-icon-aquarium.png',
+    icon: '/amphitrite/assets/extracted/home-icon-aquarium.png',
     iconClass: '-left-10 sm:-left-12 w-[98px] sm:w-[118px]',
   },
   {
     label: 'نجات ماهی‌ها',
     path: '/rescue',
-    icon: '/assets/extracted/home-icon-rescue.png',
+    icon: '/amphitrite/assets/extracted/home-icon-rescue.png',
     iconClass: '-left-10 sm:-left-12 w-[96px] sm:w-[116px]',
   },
   {
     label: 'ماهی‌های خاص ایران',
     path: '/iran-fish',
-    icon: '/assets/extracted/home-icon-iran.png',
+    icon: '/amphitrite/assets/extracted/home-icon-iran.png',
     iconClass: '-left-10 sm:-left-12 w-[98px] sm:w-[118px]',
   },
 ];

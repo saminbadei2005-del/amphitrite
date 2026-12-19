@@ -85,7 +85,7 @@ export function BlogPage() {
             id: d.id,
             authorId: String(data.authorId || ''),
             authorName: String(data.authorName || 'کاربر'),
-            authorAvatar: String(data.authorAvatar || '/assets/extracted/avatar-bluedream.jpg'),
+            authorAvatar: String(data.authorAvatar || '/amphitrite/assets/extracted/avatar-bluedream.jpg'),
             authorVerified: false,
             timeAgoFa: createdDate,
             category: (data.category as 'question' | 'photo' | 'experience') || 'photo',
@@ -158,7 +158,7 @@ export function BlogPage() {
       }
 
       const authorName = (profile?.displayName || user.displayName || 'کاربر Amphitrite').slice(0, 80);
-      const authorAvatar = (profile?.photoURL || '/assets/extracted/avatar-bluedream.jpg').slice(0, 500);
+      const authorAvatar = (profile?.photoURL || '/amphitrite/assets/extracted/avatar-bluedream.jpg').slice(0, 500);
 
       const docRef = await addDoc(collection(db, 'blogPosts'), {
         authorId: user.uid,
@@ -255,7 +255,7 @@ export function BlogPage() {
         return {
           id: d.id,
           authorName: String(data.authorName || 'کاربر'),
-          authorAvatar: String(data.authorAvatar || '/assets/extracted/avatar-bluedream.jpg'),
+          authorAvatar: String(data.authorAvatar || '/amphitrite/assets/extracted/avatar-bluedream.jpg'),
           text: String(data.text || ''),
           timeAgoFa:
             data.createdAt instanceof Timestamp
@@ -278,7 +278,7 @@ export function BlogPage() {
     if (!text) return;
 
     const authorName = (profile?.displayName || user.displayName || 'کاربر').slice(0, 80);
-    const authorAvatar = (profile?.photoURL || '/assets/extracted/avatar-bluedream.jpg').slice(0, 500);
+    const authorAvatar = (profile?.photoURL || '/amphitrite/assets/extracted/avatar-bluedream.jpg').slice(0, 500);
     const localComment = {
       id: `local-${Date.now()}`,
       authorName,
@@ -370,7 +370,7 @@ export function BlogPage() {
               />
               <div className="w-full h-full overflow-hidden amp-hero-blob border border-[#1D3251]/35 shadow-md">
                 <img
-                  src="/assets/extracted/hero-clownfish.jpg"
+                  src="/amphitrite/assets/extracted/hero-clownfish.jpg"
                   alt="ماهی وبلاگ Amphitrite"
                   className="w-full h-full object-cover"
                 />
@@ -393,7 +393,7 @@ export function BlogPage() {
 
           <div className="hidden lg:flex lg:col-span-2 justify-end">
             <img
-              src="/assets/extracted/blog-doodle-notebook.png"
+              src="/amphitrite/assets/extracted/blog-doodle-notebook.png"
               alt="دفترچه یادداشت ماهی وبلاگ"
               className="w-[128px] h-auto object-contain drop-shadow-sm"
             />

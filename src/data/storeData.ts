@@ -42,12 +42,12 @@ export const PRODUCTS: ProductItem[] = [
     price: 4990000,
     oldPrice: 5990000,
     discountPercent: 17,
-    image: '/assets/extracted/product-filter-main.jpg',
+    image: '/amphitrite/assets/extracted/product-filter-main.jpg',
     gallery: [
-      '/assets/extracted/product-filter-main.jpg',
-      '/assets/extracted/product-filter-thumb1.jpg',
-      '/assets/extracted/product-filter-thumb2.jpg',
-      '/assets/extracted/product-filter-thumb3.jpg',
+      '/amphitrite/assets/extracted/product-filter-main.jpg',
+      '/amphitrite/assets/extracted/product-filter-thumb1.jpg',
+      '/amphitrite/assets/extracted/product-filter-thumb2.jpg',
+      '/amphitrite/assets/extracted/product-filter-thumb3.jpg',
     ],
     applicationFa: 'مناسب برای آکواریوم‌های آب شیرین و شور',
     colors: [
@@ -83,7 +83,7 @@ export const PRODUCTS: ProductItem[] = [
       {
         id: 'rev-1',
         authorName: 'BlueDream',
-        authorAvatar: '/assets/extracted/avatar-bluedream.jpg',
+        authorAvatar: '/amphitrite/assets/extracted/avatar-bluedream.jpg',
         rating: 5,
         text: 'عالیه! خیلی بی‌صداست و آب رو فوق‌العاده تمیز نگه می‌داره.',
         dateFa: '۲ هفته پیش',
@@ -91,7 +91,7 @@ export const PRODUCTS: ProductItem[] = [
       {
         id: 'rev-2',
         authorName: 'SeaLover',
-        authorAvatar: '/assets/extracted/avatar-sealover.jpg',
+        authorAvatar: '/amphitrite/assets/extracted/avatar-sealover.jpg',
         rating: 5,
         text: 'نصبش خیلی راحت بود و جریان خروجی کاملاً قابل تنظیمه. برای تانک ۲۵۰ لیتری عالی جواب داد.',
         dateFa: '۱ ماه پیش',
@@ -99,7 +99,7 @@ export const PRODUCTS: ProductItem[] = [
       {
         id: 'rev-3',
         authorName: 'FishGamer',
-        authorAvatar: '/assets/extracted/avatar-fishgamer.jpg',
+        authorAvatar: '/amphitrite/assets/extracted/avatar-fishgamer.jpg',
         rating: 4,
         text: 'کیفیت بدنه و سبدهای داخلی خوبه، بسته‌بندی هم خیلی تمیز و مطمئن به دستم رسید.',
         dateFa: '۱ ماه پیش',
@@ -112,8 +112,8 @@ export const PRODUCTS: ProductItem[] = [
     subtitleFa: 'بستر طبیعی و صیقلی، ایمن برای انواع ماهی‌های زینتی آب شیرین',
     breadcrumbCategory: 'دکور و بستر',
     price: 299000,
-    image: '/assets/extracted/product-stones.jpg',
-    gallery: ['/assets/extracted/product-stones.jpg'],
+    image: '/amphitrite/assets/extracted/product-stones.jpg',
+    gallery: ['/amphitrite/assets/extracted/product-stones.jpg'],
     applicationFa: 'مناسب برای تزئین کف آکواریوم‌های آب شیرین و تراریوم',
     colors: [
       { id: 'mixed', labelFa: 'چندرنگ طبیعی', hex: '#D87D4A' },
@@ -144,7 +144,7 @@ export const PRODUCTS: ProductItem[] = [
       {
         id: 'rev-s1',
         authorName: 'SeaLover',
-        authorAvatar: '/assets/extracted/avatar-sealover.jpg',
+        authorAvatar: '/amphitrite/assets/extracted/avatar-sealover.jpg',
         rating: 5,
         text: 'رنگ‌هاش زیر نور LED فوق‌العاده قشنگ می‌شه و هیچ گرد و غباری توی آب نمی‌ندازه.',
         dateFa: '۱۰ روز پیش',
@@ -157,8 +157,8 @@ export const PRODUCTS: ProductItem[] = [
     subtitleFa: 'اکسیژن‌رسانی پیوسته با لرزشگیر سیلیکونی و مصرف برق بسیار پایین',
     breadcrumbCategory: 'پمپ هوا',
     price: 1200000,
-    image: '/assets/extracted/product-airpump.jpg',
-    gallery: ['/assets/extracted/product-airpump.jpg'],
+    image: '/amphitrite/assets/extracted/product-airpump.jpg',
+    gallery: ['/amphitrite/assets/extracted/product-airpump.jpg'],
     applicationFa: 'مناسب برای آکواریوم‌های ۲۰ تا ۲۵۰ لیتری',
     colors: [
       { id: 'black', labelFa: 'مشکی مات', hex: '#1B1F23' },
@@ -189,7 +189,7 @@ export const PRODUCTS: ProductItem[] = [
       {
         id: 'rev-a1',
         authorName: 'FishGamer',
-        authorAvatar: '/assets/extracted/avatar-fishgamer.jpg',
+        authorAvatar: '/amphitrite/assets/extracted/avatar-fishgamer.jpg',
         rating: 5,
         text: 'واقعاً بی‌صداست و حباب‌هاش خیلی یکنواخت پخش می‌شه.',
         dateFa: '۳ هفته پیش',
@@ -202,8 +202,8 @@ export const PRODUCTS: ProductItem[] = [
     subtitleFa: 'طیف نوری کامل مناسب رشد گیاهان آبی و جلوه طبیعی رنگ ماهی‌ها',
     breadcrumbCategory: 'روشنایی',
     price: 2100000,
-    image: '/assets/extracted/product-led.jpg',
-    gallery: ['/assets/extracted/product-led.jpg'],
+    image: '/amphitrite/assets/extracted/product-led.jpg',
+    gallery: ['/amphitrite/assets/extracted/product-led.jpg'],
     applicationFa: 'مناسب برای آکواریوم‌های گیاهی و آب شیرین ۵۰ تا ۹۰ سانتی‌متری',
     colors: [
       { id: 'black', labelFa: 'آلومینیوم مشکی', hex: '#22262A' },
@@ -234,7 +234,7 @@ export const PRODUCTS: ProductItem[] = [
       {
         id: 'rev-l1',
         authorName: 'BlueDream',
-        authorAvatar: '/assets/extracted/avatar-bluedream.jpg',
+        authorAvatar: '/amphitrite/assets/extracted/avatar-bluedream.jpg',
         rating: 5,
         text: 'رنگ تترا نئون‌ها و گوپی‌هام با این نور دو برابر زیباتر شده!',
         dateFa: '۲ هفته پیش',
@@ -247,8 +247,8 @@ export const PRODUCTS: ProductItem[] = [
     subtitleFa: 'بخاری اتوماتیک با شیشه کوارتز ضدشوک و کنترل دقیق دما',
     breadcrumbCategory: 'تنظیم دما',
     price: 3290000,
-    image: '/assets/extracted/product-heater.jpg',
-    gallery: ['/assets/extracted/product-heater.jpg'],
+    image: '/amphitrite/assets/extracted/product-heater.jpg',
+    gallery: ['/amphitrite/assets/extracted/product-heater.jpg'],
     applicationFa: 'مناسب برای آکواریوم‌های ۱۰۰ تا ۲۵۰ لیتری آب شیرین و شور',
     colors: [
       { id: 'steel', labelFa: 'استیل و مشکی', hex: '#4A5158' },
@@ -278,7 +278,7 @@ export const PRODUCTS: ProductItem[] = [
       {
         id: 'rev-h1',
         authorName: 'SeaLover',
-        authorAvatar: '/assets/extracted/avatar-sealover.jpg',
+        authorAvatar: '/amphitrite/assets/extracted/avatar-sealover.jpg',
         rating: 5,
         text: 'دما رو خیلی دقیق روی ۲۶ درجه نگه می‌داره و خیال آدم رو از بابت ماهی‌ها راحت می‌کنه.',
         dateFa: '۱ ماه پیش',

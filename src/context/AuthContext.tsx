@@ -87,7 +87,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           displayName: String(d.displayName || fbUser.displayName || 'کاربر Amphitrite'),
           email: String(d.email || fbUser.email || ''),
           phone: String(d.phone || fbUser.phoneNumber || ''),
-          photoURL: String(d.photoURL || fbUser.photoURL || '/assets/extracted/avatar-bluedream.jpg'),
+          photoURL: String(d.photoURL || fbUser.photoURL || '/amphitrite/assets/extracted/avatar-bluedream.jpg'),
           bio: String(d.bio || ''),
           savedPostIds: Array.isArray(d.savedPostIds) ? d.savedPostIds.slice(0, 100) : [],
           favoriteProductIds: Array.isArray(d.favoriteProductIds) ? d.favoriteProductIds.slice(0, 100) : [],
@@ -95,7 +95,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         });
       } else {
         const displayName = (extra?.name || fbUser.displayName || fbUser.email?.split('@')[0] || 'کاربر Amphitrite').slice(0, 80);
-        const photoURL = (fbUser.photoURL || '/assets/extracted/avatar-bluedream.jpg').slice(0, 500);
+        const photoURL = (fbUser.photoURL || '/amphitrite/assets/extracted/avatar-bluedream.jpg').slice(0, 500);
         const newPrivate = {
           uid: fbUser.uid,
           displayName,
@@ -137,7 +137,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         displayName: fbUser.displayName || fbUser.email?.split('@')[0] || 'کاربر Amphitrite',
         email: fbUser.email || '',
         phone: fbUser.phoneNumber || '',
-        photoURL: fbUser.photoURL || '/assets/extracted/avatar-bluedream.jpg',
+        photoURL: fbUser.photoURL || '/amphitrite/assets/extracted/avatar-bluedream.jpg',
         bio: '',
         savedPostIds: [],
         favoriteProductIds: [],

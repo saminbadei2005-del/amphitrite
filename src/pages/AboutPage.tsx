@@ -13,7 +13,7 @@ export function AboutPage() {
       <main dir="rtl" className="flex-1 w-full max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-10 pt-4 pb-12 space-y-6">
         <div className="text-center space-y-2">
           <img
-            src="/assets/extracted/logo-amphitrite.png"
+            src="/amphitrite/assets/extracted/logo-amphitrite.png"
             alt="Amphitrite"
             className="w-20 h-auto mx-auto object-contain"
           />

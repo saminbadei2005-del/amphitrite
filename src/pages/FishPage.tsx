@@ -40,7 +40,7 @@ export function FishPage() {
               />
               <div className="w-full h-full overflow-hidden amp-hero-blob border border-[#1D3251]/40 shadow-md">
                 <img
-                  src="/assets/extracted/hero-clownfish.jpg"
+                  src="/amphitrite/assets/extracted/hero-clownfish.jpg"
                   alt="ماهی کلاون‌فیش در میان شقایق دریایی"
                   className="w-full h-full object-cover"
                 />

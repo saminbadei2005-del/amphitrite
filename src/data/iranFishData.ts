@@ -42,7 +42,7 @@ export const IRAN_FISH_SPECIES: IranFishSpecies[] = [
     seenIn: 'سیستان و بلوچستان',
     statusFa: 'در خطر انقراض',
     statusTone: 'danger',
-    image: '/assets/extracted/iran-shirmahi.jpg',
+    image: '/amphitrite/assets/extracted/iran-shirmahi.jpg',
     appearance:
       'بدنی کشیده، دوکی‌شکل و بسیار هیدرودینامیک با پشت خاکستری مایل به آبی و خطوط موج‌دار نقره‌ای روی پهلوها.',
     threats: ['فشار شدید صید تجاری در فصل مهاجرت', 'کاهش ذخایر ماهی‌های کوچک‌تر (غذای اصلی)'],
@@ -58,7 +58,7 @@ export const IRAN_FISH_SPECIES: IranFishSpecies[] = [
     seenIn: 'بوشهر، هرمزگان',
     statusFa: 'آسیب‌پذیر',
     statusTone: 'warning',
-    image: '/assets/extracted/iran-hamoor.jpg',
+    image: '/amphitrite/assets/extracted/iran-hamoor.jpg',
     appearance:
       'بدنی تنومند و سر بزرگ با رنگ قهوه‌ای زیتونی و لکه‌های نارنجی تا قهوه‌ای روشن در سراسر بدن و باله‌ها.',
     threats: ['صید بی‌رویه در سنین پایین', 'تخریب زیستگاه‌های مرجانی و سنگی کف دریا'],
@@ -74,7 +74,7 @@ export const IRAN_FISH_SPECIES: IranFishSpecies[] = [
     seenIn: 'گیلان، مازندران',
     statusFa: 'کم خطر',
     statusTone: 'safe',
-    image: '/assets/extracted/iran-sefid.jpg',
+    image: '/amphitrite/assets/extracted/iran-sefid.jpg',
     appearance:
       'بدنی دوکی با پولک‌های نقره‌ای درخشان و پشت خاکستری مایل به سبز؛ از شناخته‌شده‌ترین ماهی‌های بومی شمال ایران.',
     threats: ['آلودگی رودخانه‌های تخم‌ریزی', 'سدسازی و کاهش سطح آب خزر'],
@@ -90,7 +90,7 @@ export const IRAN_FISH_SPECIES: IranFishSpecies[] = [
     seenIn: 'البرز، زاگرس',
     statusFa: 'پایدار',
     statusTone: 'safe',
-    image: '/assets/extracted/iran-ghezel.jpg',
+    image: '/amphitrite/assets/extracted/iran-ghezel.jpg',
     appearance:
       'نوار صورتی تا ارغوانی زیبا در امتداد پهلو همراه با خال‌های ریز تیره روی پشت و باله دمی.',
     threats: ['گرمایش تدریجی آب رودخانه‌های کوهستانی', 'ورود پساب و کاهش اکسیژن محلول'],
@@ -106,7 +106,7 @@ export const IRAN_FISH_SPECIES: IranFishSpecies[] = [
     seenIn: 'لرستان، کهگیلویه',
     statusFa: 'کم خطر',
     statusTone: 'safe',
-    image: '/assets/extracted/iran-khalghermez.jpg',
+    image: '/amphitrite/assets/extracted/iran-khalghermez.jpg',
     appearance:
       'بدنی طلایی-قهوه‌ای پوشیده از خال‌های قرمز و مشکی با هاله‌ی روشن اطراف هر خال؛ از جواهرات آب‌های سرد ایران.',
     threats: ['صید غیرمجاز با روش‌های مخرب', 'کاهش آبدهی چشمه‌ها در فصول خشک'],
@@ -122,7 +122,7 @@ export const IRAN_FISH_SPECIES: IranFishSpecies[] = [
     seenIn: 'بوشهر، هرمزگان',
     statusFa: 'آسیب‌پذیر',
     statusTone: 'warning',
-    image: '/assets/extracted/iran-zardpar.jpg',
+    image: '/amphitrite/assets/extracted/iran-zardpar.jpg',
     appearance:
       'بدنی کشیده با باله‌های زردرنگ تا طلایی و دو جفت سبیلک حسی در اطراف دهان برای جست‌وجوی غذا.',
     threats: ['تغییرات زیست‌محیطی و خشکسالی', 'کاهش کیفیت آب‌های ورودی به خلیج'],
@@ -135,7 +135,7 @@ export const IRAN_HABITATS: IranHabitat[] = [
   {
     id: 'rivers-nw',
     titleFa: 'رودخانه‌ها (شمال و غرب)',
-    image: '/assets/extracted/habitat-rivers-nw.jpg',
+    image: '/amphitrite/assets/extracted/habitat-rivers-nw.jpg',
     region: 'گیلان، مازندران، لرستان',
     description:
       'رودخانه‌های پرآب حوضه خزر و زاگرس مسیر اصلی تخم‌ریزی و زندگی بسیاری از گونه‌های بومی آب شیرین ایران هستند.',
@@ -144,7 +144,7 @@ export const IRAN_HABITATS: IranHabitat[] = [
   {
     id: 'persian-gulf',
     titleFa: 'سواحل جنوبی (خلیج فارس)',
-    image: '/assets/extracted/habitat-persiangulf.jpg',
+    image: '/amphitrite/assets/extracted/habitat-persiangulf.jpg',
     region: 'بوشهر، هرمزگان، سیستان و بلوچستان',
     description:
       'آب‌های گرم، صخره‌های مرجانی و جنگل‌های حرا در خلیج فارس و دریای عمان یکی از غنی‌ترین تنوع‌های زیستی آبزی را در منطقه دارند.',
@@ -153,7 +153,7 @@ export const IRAN_HABITATS: IranHabitat[] = [
   {
     id: 'urmia-lake',
     titleFa: 'دریاچه ارومیه',
-    image: '/assets/extracted/habitat-urmia.jpg',
+    image: '/amphitrite/assets/extracted/habitat-urmia.jpg',
     region: 'آذربایجان غربی و شرقی',
     description:
       'یکی از بزرگ‌ترین دریاچه‌های فوق‌شور جهان و زیستگاه آرتمیای ارومیه که غذای حیاتی پرندگان مهاجر و شبکه زیستی شمال‌غرب کشور است.',
@@ -162,7 +162,7 @@ export const IRAN_HABITATS: IranHabitat[] = [
   {
     id: 'mountain-rivers',
     titleFa: 'رودخانه‌های کوهستانی',
-    image: '/assets/extracted/habitat-mountain.jpg',
+    image: '/amphitrite/assets/extracted/habitat-mountain.jpg',
     region: 'رشته‌کوه‌های البرز و زاگرس',
     description:
       'جریان‌های سرد، شفاف و اکسیژن‌دار کوهستانی خانه اصلی گونه‌های حساس به دما مثل قزل‌آلای خال‌قرمز و رنگین‌کمان هستند.',

@@ -29,7 +29,7 @@ export const ENDANGERED_SPECIES: EndangeredSpecies[] = [
     statusCode: 'CR',
     statusLabelFa: 'در بحران (CR)',
     habitatShort: 'دریای خزر و رودخانه‌های متصل',
-    image: '/assets/extracted/rescue-sturgeon.jpg',
+    image: '/amphitrite/assets/extracted/rescue-sturgeon.jpg',
     description:
       'تاس‌ماهی ایرانی یکی از کهن‌ترین گونه‌های آبزی دریای خزر است که برای تخم‌ریزی به رودخانه‌های بزرگی مانند سفیدرود و ارس مهاجرت می‌کند. این گونه به دلیل صید بی‌رویه و تخریب مسیرهای مهاجرت در وضعیت بحرانی انقراض قرار گرفته است.',
     threats: [
@@ -51,7 +51,7 @@ export const ENDANGERED_SPECIES: EndangeredSpecies[] = [
     statusCode: 'CR',
     statusLabelFa: 'در بحران (CR)',
     habitatShort: 'حوضه رود مکونگ در جنوب‌شرقی آسیا',
-    image: '/assets/extracted/rescue-mekong.jpg',
+    image: '/amphitrite/assets/extracted/rescue-mekong.jpg',
     description:
       'یکی از بزرگ‌ترین ماهی‌های آب شیرین جهان است که می‌تواند به طول بیش از ۲.۵ متر و وزن نزدیک به ۳۰۰ کیلوگرم برسد. جمعیت این ماهی طی دهه‌های اخیر به‌شدت کاهش یافته است.',
     threats: [
@@ -73,7 +73,7 @@ export const ENDANGERED_SPECIES: EndangeredSpecies[] = [
     statusCode: 'CR',
     statusLabelFa: 'در بحران (CR)',
     habitatShort: 'رودخانه‌ها و آب‌های ساحلی اروپا و مهاجرت به دریای سرگاسو برای تخم‌ریزی',
-    image: '/assets/extracted/rescue-eel.jpg',
+    image: '/amphitrite/assets/extracted/rescue-eel.jpg',
     description:
       'مارماهی اروپایی یکی از شگفت‌انگیزترین چرخه‌های مهاجرت در طبیعت را دارد؛ پس از رشد در رودخانه‌های اروپا، هزاران کیلومتر شنا می‌کند تا به دریای سرگاسو در اقیانوس اطلس برسد و تخم‌ریزی کند.',
     threats: [
@@ -95,7 +95,7 @@ export const ENDANGERED_SPECIES: EndangeredSpecies[] = [
     statusCode: 'EN',
     statusLabelFa: 'در خطر (EN)',
     habitatShort: 'اقیانوس‌های گرم گرمسیری و معتدل',
-    image: '/assets/extracted/rescue-whaleshark-card.jpg',
+    image: '/amphitrite/assets/extracted/rescue-whaleshark-card.jpg',
     description:
       'کوسه‌نهنگ بزرگ‌ترین ماهی زنده زمین و یکی از آرام‌ترین موجودات اقیانوس است که تنها از پلانکتون‌ها و ماهی‌های بسیار ریز تغذیه می‌کند. این غول مهربان در آب‌های گرم از جمله خلیج فارس و دریای عمان نیز مشاهده شده است.',
     threats: [

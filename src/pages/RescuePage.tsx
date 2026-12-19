@@ -61,7 +61,7 @@ export function RescuePage() {
               />
               <div className="w-full h-full overflow-hidden amp-hero-blob border border-[#1D3251]/35 shadow-md">
                 <img
-                  src="/assets/extracted/rescue-hero-whaleshark.jpg"
+                  src="/amphitrite/assets/extracted/rescue-hero-whaleshark.jpg"
                   alt="کوسه‌نهنگ در اقیانوس"
                   className="w-full h-full object-cover"
                 />
@@ -187,7 +187,7 @@ export function RescuePage() {
           {/* Right 4 cols: Clean Water Sustainable Life */}
           <div className="lg:col-span-4 relative rounded-[26px] overflow-hidden border-[1.5px] border-[#6F808B] bg-[#DCE9F1] min-h-[210px] flex">
             <img
-              src="/assets/extracted/rescue-clean-water.jpg"
+              src="/amphitrite/assets/extracted/rescue-clean-water.jpg"
               alt="آب پاک، زندگی پایدار"
               className="w-[62%] h-full object-cover"
             />

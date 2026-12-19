@@ -174,7 +174,7 @@ export function ProfilePage() {
           <div className="lg:col-span-4 flex flex-col items-center text-center gap-3">
             <div className="relative">
               <img
-                src={profile.photoURL || '/assets/extracted/avatar-bluedream.jpg'}
+                src={profile.photoURL || '/amphitrite/assets/extracted/avatar-bluedream.jpg'}
                 alt={profile.displayName}
                 className="w-28 h-28 rounded-full object-cover border-4 border-[#982522] shadow-md"
               />

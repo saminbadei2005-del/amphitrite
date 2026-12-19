@@ -65,7 +65,7 @@ export function IranFishPage() {
               />
               <div className="w-full h-full overflow-hidden amp-hero-blob border border-[#1D3251]/35 shadow-md">
                 <img
-                  src="/assets/extracted/iran-hero-trout.jpg"
+                  src="/amphitrite/assets/extracted/iran-hero-trout.jpg"
                   alt="ماهی قزل‌آلای ایران"
                   className="w-full h-full object-cover"
                 />
@@ -93,7 +93,7 @@ export function IranFishPage() {
               className="relative group cursor-pointer"
             >
               <img
-                src="/assets/extracted/iran-map-graphic.png"
+                src="/amphitrite/assets/extracted/iran-map-graphic.png"
                 alt="نقشه زیستگاه‌های ماهی‌های ایران"
                 className="w-[180px] sm:w-[210px] h-auto object-contain transition-transform group-hover:scale-105"
               />
@@ -194,7 +194,7 @@ export function IranFishPage() {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center flex-1">
               <img
-                src="/assets/extracted/iran-spots-photo.jpg"
+                src="/amphitrite/assets/extracted/iran-spots-photo.jpg"
                 alt="مکان‌های دیدن ماهی‌های ایرانی"
                 className="w-full h-[145px] object-cover rounded-2xl border border-[#1D3251]/25"
               />
@@ -377,7 +377,7 @@ export function IranFishPage() {
             <div className="grid grid-cols-1 sm:grid-cols-12 gap-5 mt-4 items-center">
               <div className="sm:col-span-6 relative mx-auto w-full max-w-[280px]">
                 <img
-                  src="/assets/extracted/iran-map-graphic.png"
+                  src="/amphitrite/assets/extracted/iran-map-graphic.png"
                   alt="نقشه ایران"
                   className="w-full h-auto object-contain"
                 />

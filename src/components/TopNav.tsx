@@ -60,7 +60,7 @@ export function TopNav({ isHome = false }: { isHome?: boolean }) {
           className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-[#1D3251] rounded"
         >
           <img
-            src="/assets/extracted/logo-amphitrite.png"
+            src="/amphitrite/assets/extracted/logo-amphitrite.png"
             alt="Amphitrite"
             className="w-[54px] sm:w-[68px] lg:w-[82px] h-auto object-contain drop-shadow-sm hover:scale-105 transition-transform"
           />
@@ -182,7 +182,7 @@ export function TopNav({ isHome = false }: { isHome?: boolean }) {
             <div className="flex items-center justify-between pb-4 border-b border-[#6F808B]/40">
               <div className="flex items-center gap-3">
                 <img
-                  src="/assets/extracted/logo-amphitrite.png"
+                  src="/amphitrite/assets/extracted/logo-amphitrite.png"
                   alt="Amphitrite"
                   className="w-11 h-auto object-contain"
                 />

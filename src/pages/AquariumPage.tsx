@@ -72,7 +72,7 @@ export function AquariumPage() {
           return {
             id: d.id,
             authorName: String(data.authorName || 'کاربر'),
-            authorAvatar: String(data.authorAvatar || '/assets/extracted/avatar-bluedream.jpg'),
+            authorAvatar: String(data.authorAvatar || '/amphitrite/assets/extracted/avatar-bluedream.jpg'),
             rating: Number(data.rating || 5),
             text: String(data.text || ''),
             dateFa: 'اخیراً',
@@ -112,7 +112,7 @@ export function AquariumPage() {
     }
     if (newReviewText.trim().length < 2) return;
     const authorName = profile?.displayName || user.displayName || 'کاربر';
-    const authorAvatar = profile?.photoURL || '/assets/extracted/avatar-bluedream.jpg';
+    const authorAvatar = profile?.photoURL || '/amphitrite/assets/extracted/avatar-bluedream.jpg';
     try {
       await addDoc(collection(db, 'productReviews'), {
         productId: product.id,

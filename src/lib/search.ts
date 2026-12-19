@@ -14,12 +14,12 @@ export interface SearchResultItem {
 }
 
 const PAGES_INDEX: SearchResultItem[] = [
-  { id: 'page-fish', title: 'ماهی‌ها و زندگی‌شون', subtitle: 'دنیای شگفت‌انگیز ماهی‌ها را کشف کنید', sectionLabel: 'صفحه', path: '/fish', image: '/assets/extracted/hero-clownfish.jpg' },
-  { id: 'page-blog', title: 'ماهی وبلاگ', subtitle: 'عکس بگذار، تجربه‌ات را به اشتراک بگذار، سوال بپرس', sectionLabel: 'صفحه', path: '/blog', image: '/assets/extracted/blog-post-guppy.jpg' },
-  { id: 'page-aquarium', title: 'تجهیزات آکواریوم و فروشگاه', subtitle: 'فیلتر سطلی، نور LED، پمپ هوا، گرمکن و سنگ تزئینی', sectionLabel: 'صفحه', path: '/aquarium', image: '/assets/extracted/product-filter-main.jpg' },
-  { id: 'page-rescue', title: 'نجات ماهی‌ها', subtitle: 'هر قطره آب سالم، فرصتی دوباره برای زندگی', sectionLabel: 'صفحه', path: '/rescue', image: '/assets/extracted/rescue-hero-whaleshark.jpg' },
-  { id: 'page-iran', title: 'ماهی‌های خاص ایران', subtitle: 'ثروتی پنهان در آب‌های سرزمین‌مان', sectionLabel: 'صفحه', path: '/iran-fish', image: '/assets/extracted/iran-hero-trout.jpg' },
-  { id: 'page-about', title: 'درباره ما (داستان Amphitrite)', subtitle: 'معرفی سازنده وب‌سایت: ثمین و هدف مجموعه', sectionLabel: 'صفحه', path: '/about', image: '/assets/extracted/logo-amphitrite.png' },
+  { id: 'page-fish', title: 'ماهی‌ها و زندگی‌شون', subtitle: 'دنیای شگفت‌انگیز ماهی‌ها را کشف کنید', sectionLabel: 'صفحه', path: '/fish', image: '/amphitrite/assets/extracted/hero-clownfish.jpg' },
+  { id: 'page-blog', title: 'ماهی وبلاگ', subtitle: 'عکس بگذار، تجربه‌ات را به اشتراک بگذار، سوال بپرس', sectionLabel: 'صفحه', path: '/blog', image: '/amphitrite/assets/extracted/blog-post-guppy.jpg' },
+  { id: 'page-aquarium', title: 'تجهیزات آکواریوم و فروشگاه', subtitle: 'فیلتر سطلی، نور LED، پمپ هوا، گرمکن و سنگ تزئینی', sectionLabel: 'صفحه', path: '/aquarium', image: '/amphitrite/assets/extracted/product-filter-main.jpg' },
+  { id: 'page-rescue', title: 'نجات ماهی‌ها', subtitle: 'هر قطره آب سالم، فرصتی دوباره برای زندگی', sectionLabel: 'صفحه', path: '/rescue', image: '/amphitrite/assets/extracted/rescue-hero-whaleshark.jpg' },
+  { id: 'page-iran', title: 'ماهی‌های خاص ایران', subtitle: 'ثروتی پنهان در آب‌های سرزمین‌مان', sectionLabel: 'صفحه', path: '/iran-fish', image: '/amphitrite/assets/extracted/iran-hero-trout.jpg' },
+  { id: 'page-about', title: 'درباره ما (داستان Amphitrite)', subtitle: 'معرفی سازنده وب‌سایت: ثمین و هدف مجموعه', sectionLabel: 'صفحه', path: '/about', image: '/amphitrite/assets/extracted/logo-amphitrite.png' },
   { id: 'page-register', title: 'ثبت‌نام و ورود', subtitle: 'ساخت حساب کاربری و ورود به Amphitrite', sectionLabel: 'حساب کاربری', path: '/register' },
   { id: 'page-cart', title: 'سبد خرید', subtitle: 'مشاهده و ثبت سفارش محصولات انتخاب‌شده', sectionLabel: 'فروشگاه', path: '/cart' },
 ];

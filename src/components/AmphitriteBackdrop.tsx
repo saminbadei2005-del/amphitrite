@@ -79,7 +79,7 @@ export function AmphitriteBackdrop({
       {/* Left Coral & Seaweed Botanical Illustration */}
       {showCoral && (
         <img
-          src="/assets/extracted/coral-seaweed-left.png"
+          src="/amphitrite/assets/extracted/coral-seaweed-left.png"
           alt=""
           aria-hidden="true"
           className="pointer-events-none select-none fixed sm:absolute left-0 bottom-[62px] sm:bottom-[86px] z-[2] w-[90px] sm:w-[140px] lg:w-[165px] h-auto object-contain opacity-95"
@@ -140,7 +140,7 @@ export function AmphitriteBackdrop({
         {/* Right Starfish sitting on the ocean wave */}
         {showStarfish && (
           <img
-            src="/assets/extracted/starfish-right.png"
+            src="/amphitrite/assets/extracted/starfish-right.png"
             alt=""
             className="hidden sm:block absolute right-3 lg:right-6 bottom-2 lg:bottom-4 w-[68px] lg:w-[92px] h-auto object-contain drop-shadow-md z-10"
           />

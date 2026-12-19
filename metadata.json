@@ -1,0 +1,6 @@
+{
+  "name": "Amphitrite — دنیای شگفت‌انگیز ماهی‌ها",
+  "description": "وب‌سایت کامل Amphitrite برای شناخت ماهی‌ها، ماهی وبلاگ، فروشگاه تجهیزات آکواریوم، نجات ماهی‌ها و ماهی‌های خاص ایران.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
